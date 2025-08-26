@@ -1,0 +1,157 @@
+body {
+    background-color: #e9e9e9;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#game-container {
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#name-entry-container {
+    margin: 0 auto;
+    padding: 5px;
+    display: inline-block;
+}
+
+#name-entry-container input {
+    padding: 5px;
+    font-size: 1em;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#welcome-message {
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.5em;
+}
+
+#game-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px auto 20px auto; /* Se ajusta según sea necesario */
+    position: relative;
+}
+
+
+
+#hangman-canvas {
+    border: 2px solid #333;
+    background-color: #fafafa;
+}
+
+#word-container {
+    font-size: 2.5em;
+    letter-spacing: 0.3em;
+    flex-grow: 1;
+    text-align: center;
+}
+
+#letters-container {
+    margin-top: 30px;
+}
+
+#vidas-container {
+    position: absolute;
+    top: 200px; /* Subir un poco para alejarlo del borde inferior */
+    left: 30px; /* Mover más a la izquierda para alinear con la línea de la horca */
+    font-size: 1.2em;
+    padding: 10px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+#fallos-container {
+    position: absolute;
+    top: 240px; /* Ajustar para separar más de "vidas restantes" */
+    left: 30px; /* Mantener alineado con "vidas restantes" */
+    margin-top: 10px; /* Espacio adicional entre los contenedores */
+    font-size: 1em;
+    color: #333;
+    padding: 10px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+button {
+    padding: 15px;
+    margin: 10px;
+    border-radius: 5px;
+    font-size: 1.5em;
+    cursor: pointer;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+}
+
+button:disabled {
+    background-color: #d9534f;
+}
+
+#used-letters-container {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 1.2em;
+    padding: 10px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    background-color: #cfe7ff;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+button.used {
+    background-color: #b0b0b0; /* Gris */
+    color: white;
+    border-color: #b0b0b0;
+}
+
+#message {
+    font-size: 2em;
+    margin-top: 20px;
+}
+
+body.ganar {
+    background-color: #adf093;
+}
+
+body.perder {
+    background-color: #db8c6c;
+}
+
+/* Nueva clase para los botones cuando se gana */
+button.ganar {
+    background-color: #4CAF50;
+    color: white;
+    border-color: #2E7D32;
+}
+
+#restart-game {
+    padding: 10px 20px;
+    font-size: 1.2em;
+    border-radius: 5px;
+    border: none;
+    background-color: #007BFF;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#restart-game:hover {
+    background-color: #0056b3;
+}
